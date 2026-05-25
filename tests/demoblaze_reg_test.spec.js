@@ -40,7 +40,7 @@ test('Verify that filtering of products based on categories is working fine', {t
 
 })
 
-test.only('Verify that user is able to add a product to cart and place the order successfully', {tag: ['@smoke', '@regression', '@e2e']}, async ({ page }) => {
+test('Verify that user is able to add a product to cart and place the order successfully', {tag: ['@smoke', '@regression', '@e2e']}, async ({ page }) => {
     const homePage = new HomePage(page)
     const addToCartPage = new AddToCartPage(page)
     await page.locator("//div[@id='tbodyid']/descendant::a/child::img").first().click()   
